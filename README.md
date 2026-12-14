@@ -1,4 +1,4 @@
-# College Advising Portal — DBMS Project  
+# ScholarStack  
 A web-based application that allows **students** to view/edit enrollments and allows **advisors** to manage advisees and run reports.  
 Built using **Flask + MySQL + HTML/CSS/JS**.
 
